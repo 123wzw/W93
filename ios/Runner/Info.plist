@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>UIBackgroundModes</key>
+    <array>
+        <string>bluetooth-central</string>
+        <string>bluetooth-peripheral</string>
+        <string>location</string>
+        <string>processing</string>
+        <string>fetch</string>
+    </array>
+    <key>NSBluetoothAlwaysUsageDescription</key>
+    <string>需要使用蓝牙以连接心率带并实时获取心率数据，即使应用在后台运行也需要持续连接以确保数据不间断</string>
+    <key>NSBluetoothPeripheralUsageDescription</key>
+    <string>需要使用蓝牙以连接心率带并实时获取心率数据</string>
+    <key>NSLocationWhenInUseUsageDescription</key>
+    <string>定位权限用于记录运动轨迹</string>
+    <key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+    <string>后台定位权限用于持续记录运动轨迹，即使应用在后台运行也需要持续追踪位置以完成运动记录</string>
+    <key>NSLocationAlwaysUsageDescription</key>
+    <string>后台定位权限用于持续记录运动轨迹</string>
+    <key>NSLocationUsageDescription</key>
+    <string>需要定位权限来记录运动轨迹</string>
+    <key>GMSApiKey</key>
+    <string>YOUR_GOOGLE_MAPS_API_KEY</string>
+    <key>UIApplicationExitsOnSuspend</key>
+    <false/>
+</dict>
+</plist>

@@ -1,0 +1,23 @@
+name: heart_rate_app
+description: Flutter + flutter_blue_plus 心率带 + GPS 轨迹 + Firebase 示例
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  flutter_blue_plus: ^1.32.1
+  geolocator: ^11.0.0
+  google_maps_flutter: ^2.6.1
+  firebase_core: ^2.32.0
+  cloud_firestore: ^4.17.5
+
+dev_dependencies:
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
